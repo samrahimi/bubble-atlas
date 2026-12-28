@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 150">
+<defs>
+<radialGradient id="glass">
+<stop offset=".5" stop-color="#41f1ff" stop-opacity="0"/>
+<stop offset=".81" stop-color="#70f3ff" stop-opacity=".14"/>
+<stop offset=".94" stop-color="#c2f7ff" stop-opacity=".37"/>
+<stop offset=".99" stop-color="#faffff" stop-opacity=".85"/>
+</radialGradient>
+<linearGradient id="shine" x2=".3" y2="1">
+<stop stop-color="white" stop-opacity=".95"/><stop offset=".52" stop-color="#bbfbff" stop-opacity=".4"/><stop offset="1" stop-color="#ddfdff" stop-opacity=".04"/>
+</linearGradient>
+<linearGradient id="rim" x2=".6" y2="1">
+<stop stop-color="white"/><stop offset=".36" stop-color="#71faf8"/><stop offset=".71" stop-color="#a5d0ff" stop-opacity=".78"/><stop offset=".89" stop-color="#e0bfff"/><stop offset="1" stop-color="#fff"/>
+</linearGradient>
+</defs>
+<circle cx="75" cy="75" r="73" fill="url(#glass)" stroke="url(#rim)" stroke-width="2.5"/>
+<path fill="url(#shine)" d="M9 61C23-3 103-16 135 40Q58 4 9 61Z"/>
+<path fill="#feffff" d="M18 41C20 28 45 7 59 10Q65 14 47 21Q31 29 23 42Q16 50 18 41Z"/>
+<ellipse cx="82" cy="138" rx="27" ry="4" fill="#e3baff" opacity=".5"/>
+<path d="M57 142 Q122 152 141 98 Q145 132 99 144 Q75 150 57 142" fill="url(#shine)"/>
+<path fill="#fff" opacity=".78" d="M144 82Q145 48 128 34 Q143 59 144 82 M128 109 Q118 126 105 130 Q124 129 128 109"/>
+<g fill="#fff"><circle cx="16" cy="52" r="3.8"/><ellipse cx="70" cy="9" rx="5" ry="2.6"/><circle cx="135" cy="106" r="2.6"/></g>
+</svg>

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#086b9c" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Bubble Atlas" />
+    <meta
+      name="description"
+      content="Piece together a floating world of pictures. Play eight underwater bubble puzzles and create your own themed levels."
+    />
+    <meta property="og:image" content="https://samrahimi.github.io/bubble-atlas/assets/icon-512.png" />
+    <title>Bubble Atlas · Picture puzzles</title>
+    <link rel="icon" href="assets/icon-192.png" />
+    <link rel="apple-touch-icon" href="assets/icon-apple.png" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="assets/lilita.woff2" />
+    <link rel="preload" as="image" href="assets/board0.webp" />
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <div class="sea" aria-hidden="true"></div>
+    <main>
+      <header>
+        <button id="atlas" aria-label="Level atlas" class="medal" title="Levels">
+          <img src="assets/atlas.webp" alt="" />
+        </button>
+        <section class="title">
+          <div id="number">Level 1</div>
+          <h1>Coral Cove</h1>
+        </section>
+        <button id="settings" aria-label="Settings" class="medal" title="Settings">
+          <img src="assets/gear.webp" alt="" />
+        </button>
+      </header>
+      <section id="status" aria-label="Progress">
+        <div class="counter">
+          <img src="assets/picture.webp" alt="" /><span>Pictures</span><strong id="found">0 / 6</strong>
+        </div>
+        <button id="finn" title="How to play" aria-label="How to play">
+          <img src="assets/finn.webp" alt="" />
+        </button>
+        <div class="counter">
+          <img src="assets/hourglass.webp" alt="" /><span>Moves</span><strong id="moves"></strong>
+        </div>
+      </section>
+      <section id="field" aria-label="Picture bubbles"></section>
+      <button hidden id="result" class="primary">See results</button>
+      <section id="album" aria-label="Completed pictures"></section>
+      <p id="tip" role="status">Tap or drag matching pieces together</p>
+      <footer>
+        <button id="undo" class="tool">
+          <span class="medal"><img src="assets/undo.webp" alt="" /></span>Undo
+        </button>
+        <button id="hint" class="tool">
+          <span class="medal"><img src="assets/hint.webp" alt="" /><b>2</b></span
+          >Hint
+        </button>
+        <button id="create" class="tool">
+          <span class="medal"><img src="assets/paint.webp" alt="" /></span>Create
+        </button>
+      </footer>
+    </main>
+    <dialog aria-labelledby="heading">
+      <div class="shell">
+        <header>
+          <h2 id="heading"></h2>
+          <button id="close" aria-label="Close" class="medal">×</button>
+        </header>
+        <div id="content"></div>
+      </div>
+    </dialog>
+    <noscript>Enable JavaScript to play Bubble Atlas.</noscript>
+  </body>
+</html>

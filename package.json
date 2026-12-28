@@ -1,0 +1,11 @@
+{
+  "private": true,
+  "type": "module",
+  "name": "bubble-atlas",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node studio.mjs",
+    "test": "node --test tests/*.mjs",
+    "precache": "node scripts/precache.mjs"
+  }
+}
